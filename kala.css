@@ -1,0 +1,53 @@
+/* Vedic Space · Kalāḥ (Sacred Arts). Loaded after base.css and vs.css (the family palette, fonts, toolbar and footer).
+   Art cards on the index (as the Yātrā cards); on an art page, the essay header and introduction. */
+/* ---- art cards on the index */
+.arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:8px}
+.ycard{position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.ycard:hover,.ycard:focus-visible{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));
+  box-shadow:0 16px 36px -22px rgba(60,40,20,.45)}
+.ycard .cover{aspect-ratio:16/10;background:var(--accent-soft) center/cover no-repeat;display:grid;place-items:center}
+.ycard .cover .mark{font-family:var(--deva);font-size:2.4rem;color:var(--accent);opacity:.75}
+.ycard .body{padding:16px 18px 18px}
+.ycard .when{margin:0;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.ycard h3{margin:4px 0 0;font-size:1.2rem;font-weight:600;line-height:1.3}
+.ycard h3 .d{display:block;font-family:var(--deva);font-weight:400;font-size:1.05rem;color:var(--soft)}
+.ycard p{margin:8px 0 0;font-size:.92rem;color:var(--soft)}
+.ycard .counts{display:flex;gap:14px;margin-top:12px;font-size:.8rem;color:var(--soft)}
+.ycard .counts span{display:inline-flex;align-items:center;gap:5px}
+.ycard .counts svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ycard.soon{border-style:dashed;background:none}
+.ycard.soon:hover{transform:none;box-shadow:none}
+
+/* ---- page header, as on the Reflections essays */
+.essay-hero{text-align:center;padding:44px 0 6px}
+.essay-hero .trail{margin:0 0 18px}
+.trail{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+.trail a{color:var(--soft);text-decoration:none}
+.trail a:hover{color:var(--accent)}
+.kicker{margin:0;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);line-height:1.7}
+.essay-hero h1{font-family:var(--latin);font-weight:600;font-size:2.5rem;line-height:1.18;margin:12px auto 0;max-width:720px}
+.essay-hero h1.deva{font-family:var(--deva);font-weight:400}
+.subtitle{max-width:640px;margin:14px auto 0;font-style:italic;color:var(--soft);font-size:1.12rem;line-height:1.6}
+.byline{margin:14px 0 0;font-size:.84rem;color:var(--soft)}
+.rule{width:90px;height:3px;border-radius:3px;margin:24px auto 0;background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 35%,transparent))}
+@media (max-width:560px){.essay-hero{padding-top:30px}.essay-hero h1{font-size:1.95rem}.subtitle{font-size:1.02rem}}
+.post-back{max-width:760px;margin:10px auto 0;text-align:center;font-size:.9rem}
+.post-back a{text-decoration:none}
+
+/* ---- yātrā page: introduction and the row of chapter links */
+.intro-text{max-width:680px;margin:26px auto 0;font-size:1rem;line-height:1.75}
+.intro-text p{margin:0 0 12px}
+.intro-text .src{font-size:.84rem;color:var(--soft)}
+
+/* ---- an art page: tables of stage / time, form / who */
+.tbl{width:100%;border-collapse:collapse;font-size:.94rem;margin-top:6px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+.tbl th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.tbl td:first-child{font-weight:600;white-space:nowrap}
+@media (max-width:520px){.tbl td:first-child{white-space:normal}}
+.path{counter-reset:p;list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.path li{counter-increment:p;display:inline-flex;align-items:center;gap:8px;font-size:.9rem;border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px 5px 6px;background:var(--card)}
+.path li::before{content:counter(p);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.74rem;
+  background:var(--accent-soft);color:var(--accent);font-weight:600}
