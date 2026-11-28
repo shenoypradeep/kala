@@ -51,3 +51,20 @@
   border-radius:999px;padding:5px 14px 5px 6px;background:var(--card)}
 .path li::before{content:counter(p);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.74rem;
   background:var(--accent-soft);color:var(--accent);font-weight:600}
+
+/* ---- the Kalādarśanam introduction on the index */
+.kd .kd-part{max-width:700px;margin:0 auto;padding:22px 0;border-top:1px solid var(--line)}
+.kd .kd-part:first-of-type{border-top:0;padding-top:4px}
+.kd .kd-part .k{margin:0}
+.kd .kd-part h3{font-family:var(--latin);font-weight:600;font-size:1.28rem;margin:4px 0 10px;color:var(--ink)}
+.kd .kd-part p{margin:0 0 12px;line-height:1.75}
+.kd .verse{margin:16px 0 18px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.kd .verse .sa{font-family:var(--deva);font-size:1.25rem;line-height:1.75;white-space:pre-line}
+.kd .verse .ia{font-style:italic;color:var(--soft);white-space:pre-line;margin-top:6px;font-size:.95rem}
+.kd .verse .tr{margin-top:10px;font-size:.97rem}
+.kd .verse .src{margin:8px 0 0;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:560px){.kd .verse{padding:14px 12px}.kd .verse .sa{font-size:1.12rem}}
+.kd .kd-close{max-width:640px;margin:10px auto 0;padding:18px 22px;text-align:center;font-style:italic;font-size:1.05rem;line-height:1.7;
+  border-radius:16px;background:linear-gradient(135deg,var(--accent-soft),color-mix(in srgb,var(--accent-soft) 30%,var(--card)));
+  border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line))}
+.kd .kd-close p{margin:0}
