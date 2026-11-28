@@ -1,0 +1,11 @@
+{
+  "name": "Kalākṛti · Music practice with Anupallavi ji",
+  "short_name": "Kalākṛti",
+  "description": "Practice companion for Music Sessions with Anupallavi ji: guided session, learning path, practice tracker, songs, śruti drone and tāla.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfaf5",
+  "theme_color": "#fdfaf5",
+  "icons": [{ "src": "../assets/logo-128.png", "sizes": "128x128", "type": "image/png" }]
+}
