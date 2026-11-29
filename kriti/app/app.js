@@ -1,4 +1,4 @@
-/* Kriti · the practice app for Music Sessions with Anupallavi ji (kala.vedicspace.in/kalakriti/).
+/* Kriti · the practice app for Music Sessions with Anupallavi ji (kala.vedicspace.in/kriti/app/).
    Follows the class format: voice warm-up, the day's lesson in the traditional order, a devotional song to close.
    Learners, learning path, practice log and songs are kept in this browser only (localStorage), with export/import. */
 (function(){
