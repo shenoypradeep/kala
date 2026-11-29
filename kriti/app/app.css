@@ -1,4 +1,4 @@
-/* Kalākṛti · the practice app for Music Sessions with Anupallavi.
+/* Kriti · the practice app for Music Sessions with Anupallavi.
    Loaded after base.css (palette, fonts) and vs.css (toolbar, buttons, cards). Mobile first. */
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 .app{max-width:640px;margin:0 auto;padding:6px 16px 28px}
