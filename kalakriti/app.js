@@ -1,4 +1,4 @@
-/* Kalākṛti · the practice app for Music Sessions with Anupallavi ji (kala.vedicspace.in/kalakriti/).
+/* Kriti · the practice app for Music Sessions with Anupallavi ji (kala.vedicspace.in/kalakriti/).
    Follows the class format: voice warm-up, the day's lesson in the traditional order, a devotional song to close.
    Learners, learning path, practice log and songs are kept in this browser only (localStorage), with export/import. */
 (function(){
@@ -442,7 +442,7 @@ function songDlg(id){
 /* backup */
 function exportData(){
   var blob = new Blob([JSON.stringify(S, null, 1)], { type:"application/json" }), a = document.createElement("a");
-  a.href = URL.createObjectURL(blob); a.download = "kalakriti-backup-" + today() + ".json"; document.body.appendChild(a); a.click();
+  a.href = URL.createObjectURL(blob); a.download = "kriti-backup-" + today() + ".json"; document.body.appendChild(a); a.click();
   setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
 function importData(file){
@@ -450,7 +450,7 @@ function importData(file){
   r.onload = function(){ try { var d = JSON.parse(r.result); if (!d || d.v !== 1 || !Array.isArray(d.learners)) throw 0;
       if (!confirm("Replace what is on this device with this copy (" + d.learners.length + " learner" + (d.learners.length === 1 ? "" : "s") + ")?")) return;
       localStorage.setItem(KEY, JSON.stringify(d)); S = load(); sess = null; closeDlg(); boot(); toast("Restored");
-    } catch(e) { toast("That file is not a Kalākṛti copy"); } };
+    } catch(e) { toast("That file is not a Kriti copy"); } };
   r.readAsText(file);
 }
 

@@ -1,6 +1,6 @@
-/* Kalākṛti: keeps the app usable offline. Network first, so a new version is picked up whenever there is a connection. */
-var CACHE = "kalakriti-20261129";
-var SHELL = ["./", "index.html", "app.css?v=20261129", "app.js?v=20261129", "manifest.json",
+/* Kriti: keeps the app usable offline. Network first, so a new version is picked up whenever there is a connection. */
+var CACHE = "kriti-20261130";
+var SHELL = ["./", "index.html", "app.css?v=20261130", "app.js?v=20261130", "manifest.json",
   "../base.css?v=20261129", "../vs.css?v=20261129", "../kala.js?v=20261129", "../assets/logo-128.png"];
 self.addEventListener("install", function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){ return c.addAll(SHELL); }).then(function(){ return self.skipWaiting(); }));
